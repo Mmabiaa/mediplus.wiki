@@ -38,18 +38,13 @@ Experience Mediplus in action! Check out our live demo at [Mediplus Live Demo](h
 ### Mobile
 ### This is a demo screenshot of how it appears on mobile
 ![](https://github.com/Mmabiaa/mediplus/blob/main/screenshots/s7.jpg)
-![](https://github.com/Mmabiaa/mediplus/blob/main/screenshots/s6.jpg)
+
 
 
 ### Desktop
 ### This is a demo screenshot of how it appears on Desktop PC
 ![](https://github.com/Mmabiaa/mediplus/blob/main/screenshots/Screenshot%20(34).png)
 ![](https://github.com/Mmabiaa/mediplus/blob/main/screenshots/Screenshot%20(25).jpg)
-![](https://github.com/Mmabiaa/mediplus/blob/main/screenshots/Screenshot%20(26).jpg)
-![](https://github.com/Mmabiaa/mediplus/blob/main/screenshots/Screenshot%20(27).jpg)
-![](https://github.com/Mmabiaa/mediplus/blob/main/screenshots/Screenshot%20(28).jpg)
-![](https://github.com/Mmabiaa/mediplus/blob/main/screenshots/Screenshot%20(29).jpg)
-![](https://github.com/Mmabiaa/mediplus/blob/main/screenshots/Screenshot%20(30).png)
 
 
 
